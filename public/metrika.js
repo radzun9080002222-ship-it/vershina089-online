@@ -1,9 +1,9 @@
 (function () {
-  var id = 114213600; // City counter, dima.radzun.
+  var id = 114854998; // City counter, dima.radzun.
   if (!id) return;
   window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
   window.ym.l = Date.now();
-  window.ym(id, 'init', { webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true });
+  window.ym(id, 'init', { clickmap: true, accurateTrackBounce: true, trackLinks: true });
   var script = document.createElement('script');
   script.async = true;
   script.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + id;
